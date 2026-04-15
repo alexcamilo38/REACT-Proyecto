@@ -1,0 +1,42 @@
+.hero {
+  background-color: #12142d; /* Azul muy oscuro de fondo */
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 80px 10%;
+  color: white;
+  min-height: 400px;
+  gap: 40px;
+  font-family: sans-serif;
+}
+
+/* Columna de Texto */
+.content {
+  flex: 1;
+  max-width: 600px;
+}
+
+/* Título EASYMATRIC */
+.main-title {
+  font-size: 4rem;
+  font-weight: 800;
+  margin: 0 0 20px 0;
+  letter-spacing: -2px;
+}
+
+/* El "MATRIC" en azul claro */
+.main-title span {
+  color: #4a90e2; /* Azul brillante */
+  margin-left: 5px;
+}
+.btn-main {
+  background-color: #00bcd4; /* Color cian */
+  color: white;
+  border: none;
+  padding: 15px 30px;
+  font-size: 1rem;
+  font-weight: bold;
+  border-radius: 5px;
+  cursor: pointer;
+  transition: background 0.3s ease;
+}

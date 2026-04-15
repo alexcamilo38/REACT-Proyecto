@@ -1,0 +1,15 @@
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  padding: 20px;
+  background: #1a1a3d;
+  color: white;
+}
+nav {
+  display: flex;
+  gap: 30px; /* separa los enlaces */
+}
+nav a {
+  color: white; /* letra blanca */
+  text-decoration: none;
+}
